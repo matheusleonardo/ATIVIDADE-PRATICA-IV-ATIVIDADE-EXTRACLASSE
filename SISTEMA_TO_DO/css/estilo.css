@@ -1,0 +1,239 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+    margin: 0;
+}
+
+.bloco {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+    flex: 1;
+}
+
+nav.menu {
+    background-color: #007bff; 
+    padding: 15px 0;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+}
+
+nav.menu ul {
+    list-style: none;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+
+nav.menu ul li {
+    display: inline-block; 
+    margin: 5px; 
+}
+
+nav.menu a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95em;
+    background-color: rgba(255, 255, 255, 0.2); 
+    padding: 8px 20px;  
+    border-radius: 30px; 
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease; 
+}
+
+nav.menu a:hover {
+    background-color: white; 
+    color: #007bff;
+    transform: translateY(-2px); 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+nav.menu a.botao-sair {
+    background-color: rgba(220, 53, 69, 0.8); 
+    border-color: #dc3545;
+}
+nav.menu a.botao-sair:hover {
+    background-color: #dc3545;
+    color: white;
+}
+
+.link-voltar {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #666;
+    font-size: 0.9em;
+    text-decoration: none;
+}
+
+.link-voltar:hover {
+    color: #007bff;
+    text-decoration: underline;
+}
+
+.cartoes {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
+
+.cartoes h3, .cartoes h5 {
+    margin-bottom: 15px;
+    color: #444;
+}
+
+
+input[type="text"], 
+input[type="email"], 
+input[type="password"], 
+textarea, 
+select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+.botoes {
+    display: inline-block;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9em;
+    text-align: center;
+    transition: background 0.3s;
+}
+
+.botao-pequeno {
+    padding: 5px 10px;
+    font-size: 0.8em;
+}
+
+.primeiro-botao { 
+    background-color: #007bff; 
+    color: white; 
+
+}
+.primeiro-botao:hover { 
+    background-color: #0056b3; 
+}
+
+.botao-cadastro { 
+    background-color: #28a745; 
+    color: white; 
+}
+.botao-cadastro:hover { 
+    background-color: #218838; 
+}
+
+.botao-sucesso { 
+    background-color: #28a745; 
+    color: white; 
+}
+.botao-sucesso:hover { 
+    background-color: #218838; 
+}
+
+.botao-erro { 
+    background-color: #dc3545; 
+    color: white; 
+}
+.botao-erro:hover { 
+    background-color: #c82333; 
+}
+
+.botao-aviso { 
+    background-color: #ffc107; 
+    color: #333; 
+
+}
+.botao-aviso:hover { 
+    background-color: #e0a800; 
+}
+
+.botao-menor { 
+    background-color: #6c757d; 
+    color: white; 
+}
+
+.largura-100 { 
+    width: 100%; 
+    display: block; 
+}
+
+.etiquetas {
+    padding: 5px 10px;
+    border-radius: 12px;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+
+.etiquetas-pendente { 
+    background-color: #ffc107; 
+    color: #333; 
+
+}
+.etiquetas-concluida { 
+    background-color: #28a745; 
+    color: white; 
+}
+
+.grade-tarefas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); 
+    gap: 20px;
+}
+
+.ajuste-tela {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.ajuste-acoes {
+    display: flex;
+    gap: 5px;
+}
+
+.login-ajuste {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.caixa-login {
+    width: 100%;
+    max-width: 400px;
+}
+
+footer {
+    background-color: #343a40;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9em;
+    width: 100%;
+    margin-top: auto; 
+}
